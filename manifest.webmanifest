@@ -1,0 +1,19 @@
+{
+  "name": "Las 12 Uvas del 31",
+  "short_name": "12 Uvas",
+  "description": "Come las 12 uvas del 31 de diciembre, pide un deseo con cada una y descubre la probabilidad de que se cumpla.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090717",
+  "theme_color": "#090717",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icons/grape-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
